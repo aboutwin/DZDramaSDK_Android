@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.dz.sdk</groupId>
   <artifactId>drama-sdk</artifactId>
-  <version>1.0.0</version>
+  <version>1.0.0.26122901</version>
   <packaging>aar</packaging>
   <name>Drama SDK</name>
   <description>Unified Android Short Drama Content SDK</description>
