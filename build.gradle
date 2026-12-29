@@ -9,7 +9,7 @@ def coordinate = { String environmentName, String propertyName, String fallback 
     System.getenv(environmentName) ?: providers.gradleProperty(propertyName).getOrElse(fallback)
 }
 group = coordinate('GROUP', 'group', 'com.dz.sdk')
-version = coordinate('VERSION', 'version', '1.0.0')
+version = coordinate('VERSION', 'version', '1.0.0.26122901')
 def binaryArtifactId = coordinate('ARTIFACT', 'artifact', 'drama-sdk')
 def binaryAar = file('drama-sdk.aar')
 def dependencyPom = file('drama-sdk.pom')
